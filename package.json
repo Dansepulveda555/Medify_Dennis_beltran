@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "googleapis": "^160.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mercadopago": "^2.9.0",
+    "mysql2": "^3.15.1",
+    "next": "^15.5.3",
+    "nodemailer": "^7.0.6"
+  }
+}
